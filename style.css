@@ -1,0 +1,120 @@
+/*
+    General Styles 
+    4/29/2026 - Nyx
+*/
+
+body {
+    margin: 0;
+    background-image: url("img/dots-red.jpg");
+}
+
+a {
+    all: unset;
+    cursor: pointer;
+}
+
+/* Title head ----- */
+
+#main_logo {
+    height: calc(min(100px, 10vw))
+}
+
+#title_bar {
+    background: linear-gradient(35deg, #19d19a, #7cdc14);
+    clear: both;
+    padding: 0.4%;
+    width: 100%;
+    color: #000;
+    margin-bottom: 3%;
+
+}
+
+a#home_button {
+    /* font-size: 34pt; */
+    float: left;
+    margin-left: 2%;
+    margin-right: 4%;
+}
+
+#title_bar {
+    float: left;
+    clear: both;
+    
+}
+
+#bar_options {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+a.title_bar_option {
+    font-size: 24pt;
+    padding-left: 4%;
+    padding-right: 4%;
+    margin-top: 2%;
+    margin-bottom: 0.5%;
+    margin-left: 4%;
+
+    border-width: 0px 0px 3px 0px ;
+    border-color: black;
+    border-style: solid;
+}
+
+/* ------ Title Head */
+
+
+/* Main Body ------ */
+#main {
+    float: left;
+    border-radius: 23px;
+
+    background-color: rgba(43, 43, 43, 0.35);
+    background-blend-mode: soft-light;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    
+    width: 89%;
+    margin-left: 4%;
+    margin-bottom: 4%;
+    padding: 1%;
+
+    color: #fff;
+
+}
+
+div.sub_section_title {
+    font-size: 24pt;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-bottom: 9px;
+}
+
+div.sub_section_body {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-size: 14pt;
+    padding: 3%;
+}
+/* ------ Main Body */
+
+/* More Info Tail ------ */
+#tail {
+    width: 80%;
+    background-color: #000;
+    float: left;
+    clear: both;
+    color: #737272;
+    padding: 10%;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 50vh;
+}
+
+div.tail_container {
+    text-align: left;
+    font-size: 7pt;
+}
+/* ------ More Info Tail */

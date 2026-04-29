@@ -1,0 +1,48 @@
+
+/* Quiz Canvas */
+#quiz_canvas {
+    margin: 7%;
+
+    border-radius: 25px;
+    border-width: 5px;
+    border-color: #6d6c6c;
+    border-style: solid;
+
+    background: linear-gradient(#fff, #a3a2a2);
+    color: black;
+
+    padding: 2.5%;
+}
+
+div.quiz_body {
+    border-radius: 7px;
+    border-width: 2px;
+    border-color: #41afdf;
+    border-style: solid;
+
+    padding: 3%;
+}
+
+div.quiz_title {
+    font-size: 20pt;
+    margin-bottom: 3%;
+}
+
+div.quiz_options_container {
+    font-size: 15pt;
+    margin-bottom: 3%;
+}
+
+div.quiz_option {
+    padding-left: 3%;
+    padding-bottom: 1%;
+    padding-top: 1%;
+
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    border-radius: 5px;
+}
+
+div.quiz_option:hover {
+    background-color: #6d6c6c;
+}
