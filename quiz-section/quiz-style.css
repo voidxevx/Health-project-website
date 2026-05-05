@@ -14,7 +14,7 @@
     padding: 2.5%;
 }
 
-div.quiz_body {
+#quiz_body {
     border-radius: 7px;
     border-width: 2px;
     border-color: #41afdf;
@@ -45,4 +45,10 @@ div.quiz_option {
 
 div.quiz_option:hover {
     background-color: #6d6c6c;
+}
+
+div.quiz_end_card {
+    font-size: 40pt;
+    padding: 15%;
+    text-align: center;
 }
