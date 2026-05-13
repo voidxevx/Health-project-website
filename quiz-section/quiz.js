@@ -67,7 +67,7 @@ const QUIZZES = [
         new QuizAnswer("After building a tolerance", false),
         new QuizAnswer("Sometimes", false),
     ]),
-    new Quiz("Which of the bellow are examples of side effect of taking inhalants?", [
+    new Quiz("Which of the below are examples of side effect of taking inhalants?", [
         new QuizAnswer("death, asphyxiation, brain damage", true),
         new QuizAnswer("spontaneous combustion, pregnancy, greening", false),
         new QuizAnswer("There are no size effects", false)
@@ -80,11 +80,17 @@ const QUIZZES = [
         new QuizAnswer("40+", false),
         new QuizAnswer("All ages", false),
     ]),
-    new Quiz("", [
-
+    new Quiz("Are inhalants addictive?", [
+        new QuizAnswer("Yes", true),
+        new QuizAnswer("Very Addictive", true),
+        new QuizAnswer("No", false),
+        new QuizAnswer("Sometimes", false)
     ]),
-    new Quiz("", [
-
+    new Quiz("What is the best way to reduce harm?", [
+        new QuizAnswer("Take inhalants every day to build an immunity", false),
+        new QuizAnswer("Take only in small amounts", false),
+        new QuizAnswer("Don't take inhalants", true),
+        new QuizAnswer("Attack people who do inhalants", false)
     ]),
 ];
 
